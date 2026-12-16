@@ -57,6 +57,10 @@ quit
 
 `go` 返回 `bestmove`。权重已内置。
 
+## Windows 下载
+
+[V4 Flash 和 V4 Pro Windows 程序包](https://github.com/kevion2026/CatChess-V4/releases/tag/v4.0.0-noncommercial)
+
 ## 许可证
 
-本仓库源码及自有模型权重采用 [MIT 许可证](LICENSE)。
+本仓库引擎源码采用 [MIT 许可证](LICENSE)。本次发布的 V4 Flash 和 V4 Pro 权重仅限合法、非商业用途，见 [权重许可](MODEL-LICENSE.md)。Windows 包含有权重。此前授予的许可继续适用于按当时条款取得的副本。
